@@ -1,0 +1,41 @@
+# Android/Gradle generated files
+*.iml
+.gradle/
+build/
+app/build/
+local.properties
+/captures/
+/.externalNativeBuild/
+/.cxx/
+
+# Android Studio
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# Confidential assignment material and local exports
+*.pdf
+*.doc
+*.docx
+screenshots/
+recordings/
+
+# Credentials and signing material
+*.jks
+*.keystore
+*.p12
+google-services.json
+
+*.mp4
+*.apk
+.idea/
+local.properties
+.gradle/
+**/build/

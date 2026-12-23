@@ -1,0 +1,206 @@
+[
+  {
+    "id": "kitchen_001",
+    "name": "Amma's Andhra Hearth",
+    "cuisine": "Andhra",
+    "pricePerTiffin": 149,
+    "type": "NON_VEG",
+    "rating": 4.8,
+    "weeklyMenu": {
+      "monday": "Gutti vankaya, dal, rice and curd",
+      "tuesday": "Chicken pulusu, beans poriyal and rice",
+      "wednesday": "Tomato pappu, potato fry and chapati",
+      "thursday": "Fish curry, cabbage stir-fry and rice",
+      "friday": "Paneer kura, sambar and rice",
+      "saturday": "Mutton keema, rasam and rice",
+      "sunday": "Vegetable biryani, raita and sweet pongal"
+    }
+  },
+  {
+    "id": "kitchen_002",
+    "name": "Dilli Ghar Ka Khana",
+    "cuisine": "North Indian",
+    "pricePerTiffin": 139,
+    "type": "VEG",
+    "rating": 4.7,
+    "weeklyMenu": {
+      "monday": "Rajma, jeera rice, salad and roti",
+      "tuesday": "Aloo gobi, dal tadka and roti",
+      "wednesday": "Chole, rice and onion salad",
+      "thursday": "Palak paneer, pulao and raita",
+      "friday": "Dal makhani, bhindi and roti",
+      "saturday": "Kadhi pakora, rice and papad",
+      "sunday": "Veg kofta, naan and kheer"
+    }
+  },
+  {
+    "id": "kitchen_003",
+    "name": "Malabar Lunch Box",
+    "cuisine": "Kerala",
+    "pricePerTiffin": 159,
+    "type": "NON_VEG",
+    "rating": 4.9,
+    "weeklyMenu": {
+      "monday": "Avial, moru curry, rice and pickle",
+      "tuesday": "Kerala chicken roast, thoran and rice",
+      "wednesday": "Sambar, olan, cabbage thoran and rice",
+      "thursday": "Fish molee, beans thoran and appam",
+      "friday": "Vegetable stew, appam and payasam",
+      "saturday": "Beef ularthiyathu, parotta and salad",
+      "sunday": "Chicken biryani, raita and semiya payasam"
+    }
+  },
+  {
+    "id": "kitchen_004",
+    "name": "Bengal Bati",
+    "cuisine": "Bengali",
+    "pricePerTiffin": 169,
+    "type": "NON_VEG",
+    "rating": 4.6,
+    "weeklyMenu": {
+      "monday": "Shukto, dal, rice and begun bhaja",
+      "tuesday": "Doi chicken, aloo posto and rice",
+      "wednesday": "Cholar dal, luchi and payesh",
+      "thursday": "Rui macher jhol, dal and rice",
+      "friday": "Chingri malai curry, beans and rice",
+      "saturday": "Kosha mangsho, luchi and salad",
+      "sunday": "Basanti pulao, paneer curry and mishti doi"
+    }
+  },
+  {
+    "id": "kitchen_005",
+    "name": "Mumbai Masala Home",
+    "cuisine": "Maharashtrian",
+    "pricePerTiffin": 129,
+    "type": "VEG",
+    "rating": 4.5,
+    "weeklyMenu": {
+      "monday": "Matki usal, bhakri and rice",
+      "tuesday": "Bharli vangi, varan and chapati",
+      "wednesday": "Misal, pav and cucumber salad",
+      "thursday": "Pithla, bhakri and thecha",
+      "friday": "Batata bhaji, amti and rice",
+      "saturday": "Kothimbir vadi, dal and chapati",
+      "sunday": "Masale bhaat, kadhi and shrikhand"
+    }
+  },
+  {
+    "id": "kitchen_006",
+    "name": "Chennai Sappadu",
+    "cuisine": "Tamil",
+    "pricePerTiffin": 135,
+    "type": "VEG",
+    "rating": 4.8,
+    "weeklyMenu": {
+      "monday": "Sambar, beans poriyal, rice and appalam",
+      "tuesday": "Kootu, rasam, cabbage poriyal and rice",
+      "wednesday": "Lemon rice, potato roast and curd",
+      "thursday": "Drumstick sambar, carrot poriyal and rice",
+      "friday": "Puli kuzhambu, keerai and rice",
+      "saturday": "Vegetable kurma, chapati and payasam",
+      "sunday": "Bisibele bath, vadai and curd rice"
+    }
+  },
+  {
+    "id": "kitchen_007",
+    "name": "Punjabi Rasoi Nook",
+    "cuisine": "Punjabi",
+    "pricePerTiffin": 145,
+    "type": "NON_VEG",
+    "rating": 4.7,
+    "weeklyMenu": {
+      "monday": "Chana dal, aloo jeera and roti",
+      "tuesday": "Butter chicken, dal and naan",
+      "wednesday": "Matar paneer, pulao and raita",
+      "thursday": "Amritsari fish, chole and roti",
+      "friday": "Sarson saag, makki roti and lassi",
+      "saturday": "Rajma, jeera rice and salad",
+      "sunday": "Chicken tikka masala, naan and kheer"
+    }
+  },
+  {
+    "id": "kitchen_008",
+    "name": "Gujarati Ghar Nu Bhojan",
+    "cuisine": "Gujarati",
+    "pricePerTiffin": 125,
+    "type": "VEG",
+    "rating": 4.6,
+    "weeklyMenu": {
+      "monday": "Dal dhokli, papad and chaas",
+      "tuesday": "Undhiyu, puri and shrikhand",
+      "wednesday": "Sev tameta, dal and rotli",
+      "thursday": "Kadhi, khichdi and bateta nu shaak",
+      "friday": "Methi thepla, chundo and curd",
+      "saturday": "Handvo, moong dal and salad",
+      "sunday": "Fafda, jalebi, dal and rice"
+    }
+  },
+  {
+    "id": "kitchen_009",
+    "name": "Hyderabadi Dastarkhwan",
+    "cuisine": "Hyderabadi",
+    "pricePerTiffin": 179,
+    "type": "NON_VEG",
+    "rating": 4.9,
+    "weeklyMenu": {
+      "monday": "Bagara baingan, dalcha and rice",
+      "tuesday": "Chicken 65, mirchi ka salan and rice",
+      "wednesday": "Haleem, naan and onion salad",
+      "thursday": "Mutton qorma, khatti dal and rice",
+      "friday": "Paneer do pyaza, dal and roti",
+      "saturday": "Kacchi biryani, mirchi ka salan and raita",
+      "sunday": "Nihari, sheermal and double ka meetha"
+    }
+  },
+  {
+    "id": "kitchen_010",
+    "name": "Coastal Konkan Kitchen",
+    "cuisine": "Goan",
+    "pricePerTiffin": 165,
+    "type": "NON_VEG",
+    "rating": 4.7,
+    "weeklyMenu": {
+      "monday": "Moong usal, rice and kokum kadhi",
+      "tuesday": "Goan fish curry, rice and salad",
+      "wednesday": "Chicken xacuti, poi and vegetable bhaji",
+      "thursday": "Prawn balchao, dal and rice",
+      "friday": "Vegetable cafreal, bread and soup",
+      "saturday": "Pork vindaloo, sannas and salad",
+      "sunday": "Mushroom recheado, rice and bebinca"
+    }
+  },
+  {
+    "id": "kitchen_011",
+    "name": "Lucknowi Dabba",
+    "cuisine": "Awadhi",
+    "pricePerTiffin": 155,
+    "type": "NON_VEG",
+    "rating": 4.8,
+    "weeklyMenu": {
+      "monday": "Dal gosht, rice and kachumber",
+      "tuesday": "Galouti kebab, paratha and mint chutney",
+      "wednesday": "Aloo matar, dal and roti",
+      "thursday": "Awadhi chicken korma, naan and salad",
+      "friday": "Subz biryani, raita and shorba",
+      "saturday": "Nargisi kofta, pulao and seviyan",
+      "sunday": "Mutton biryani, salan and raita"
+    }
+  },
+  {
+    "id": "kitchen_012",
+    "name": "Bihar Aangan Bhoj",
+    "cuisine": "Bihari",
+    "pricePerTiffin": 119,
+    "type": "VEG",
+    "rating": 4.5,
+    "weeklyMenu": {
+      "monday": "Litti chokha, curd and green chutney",
+      "tuesday": "Sattu paratha, aloo bhujia and curd",
+      "wednesday": "Dal pitha, tomato chutney and salad",
+      "thursday": "Kadhi bari, rice and papad",
+      "friday": "Chana ghughni, roti and kheer",
+      "saturday": "Masoor dal, pumpkin bhujia and rice",
+      "sunday": "Vegetable pulao, raita and malpua"
+    }
+  }
+]
